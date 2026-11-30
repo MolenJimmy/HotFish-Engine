@@ -1,0 +1,24 @@
+# VS/IDE generated
+.vs/
+*.sln
+*.vcxproj
+*.vcxproj.filters
+*.vcxproj.user
+*.suo
+*.user
+
+# Build output
+bin/
+bin-int/
+bin_int/
+!vendor/bin/
+!vendor/bin/**
+*.obj
+*.pdb
+*.lib
+*.exe
+!vendor/bin/premake/premake5.exe
+
+# Misc
+imgui.ini
+*.excalidraw

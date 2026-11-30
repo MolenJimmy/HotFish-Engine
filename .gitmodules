@@ -1,0 +1,13 @@
+[submodule "RedFish/vendor/spdlog"]
+	path = RedFish/vendor/spdlog
+	url = https://github.com/gabime/spdlog
+[submodule "RedFish/vendor/GLFW"]
+	path = RedFish/vendor/GLFW
+	url = https://github.com/glfw/glfw
+[submodule "RedFish/vendor/imgui"]
+	path = RedFish/vendor/imgui
+	url = https://github.com/ocornut/imgui
+[submodule "RedFish/vendor/glm"]
+	path = RedFish/vendor/glm
+	url = https://github.com/g-truc/glm
+
